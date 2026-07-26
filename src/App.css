@@ -1,0 +1,86 @@
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.app {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 35px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  color: white;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 14px 16px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.click {
+  padding: 14px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #2563eb;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.click:hover {
+  transform: translateY(-2px);
+  background: #f1f5f9;
+}
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 20px;
+  color: #1e293b;
+}
+
+.weather-card p {
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+.temperature {
+  font-size: 42px !important;
+  font-weight: bold;
+}
+
+@media (max-width: 500px) {
+  .search-box {
+    flex-direction: column;
+  }
+
+  .click {
+    width: 100%;
+  }
+
+  .app {
+    padding: 25px 20px;
+  }
+}
