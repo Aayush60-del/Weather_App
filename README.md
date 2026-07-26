@@ -65,10 +65,3 @@ Aayush
 GitHub: Aayush60-del
 
 ⭐ If you like this project, consider giving it a star!
-
-
-### My recommendation
-
-For your **small learning projects**, keep README around **30–60 lines** like this. Your **big portfolio projects** like your AI Resume Analyzer or Symponify can have more detailed READMEs with architecture, screenshots, features, deployment, and technical details.
-
-This one is **perfectly enough for your Weather
